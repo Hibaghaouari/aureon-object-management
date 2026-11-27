@@ -1,0 +1,35 @@
+# Qt / qmake build output
+build/
+build-*/
+Makefile
+Makefile.*
+*.o
+*.obj
+moc_*.cpp
+moc_*.h
+moc_predefs.h
+ui_*.h
+qrc_*.cpp
+.qmake.stash
+debug/
+release/
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.autosave
+CMakeLists.txt.user
+
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.app
+
+# Windows / editor leftovers
+*- Copie.*
+*- Copy.*
+Thumbs.db
+desktop.ini
+.DS_Store
